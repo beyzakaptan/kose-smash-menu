@@ -1,1 +1,109 @@
-<h1>Köşe Smash</h1>
+<!DOCTYPE html>
+<html lang="tr">
+
+<!-- HEAD ekranda görünmeyen ayarlar bölümü -->
+
+<head>
+    <!-- Karakter kodlaması. Bu olmazsa ş, ğ, ı gibi harfler bozuk çıkabilir. -->
+    <meta charset="UTF-8">
+
+    <!-- Mobil cihazlarda ekranın boyutuna göre sayfanın boyutunu ayarlamak için gerekli -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!--Tarayıcı sekmesinde görünecek olan başlık -->
+    <title>Köşe Smash . Menü</title>
+
+    <!--google ve paylaşılan linklerde görünecek kısa açıklama-->
+    <meta name="description" content="Köşe Smash online menü: snash burger, tenders, taco ve kahve."> 
+
+    <!--telefonda tarayıcının üst kısmında görünen renk.-->
+    <meta name="theme-color" content="#F4F4F2">
+
+    <!-- GOOGLE FONTS: yazı tiplerini Google'ın sunucusundan indiriyoruz.
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=DM+Serif+Display&family=Yellowtail&display=swap" rel="stylesheet">
+
+    <!-- CSS dosyalarını ekliyoruz. -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<!-- BODY ekranda görünen her şeyi buraya yazıyoruz -->
+<body>
+
+    <!-- açılış animasyonu -->
+     <div id="intro" class="intro">
+    <div class="intro__burger"></div>
+    <p class="intro__caption" aria-live="polite">Sac kızıyor…</p>
+    <div class="intro__progress"></div>
+    <!-- type="button": bu bir form gönderme düğmesi değil, sıradan bir düğme -->
+    <button class="intro__skip" type="button">Geç</button>
+  </div>
+
+     <!-- yapışkan üst çubuk -->
+     <!--nav gezinme bölümü demek aşağı kayınca ekranın üstünde kalmaya devam edecek-->
+     <nav class="topbar" aria-label="Üst menü">
+        <!-- href="#home": tıklanınca sayfanın id="home" olan bölümüne gider -->
+        <a class="topbar__brand" href="#home">KÖŞE SMASH</a>
+           
+
+        <div class="topbar__actions">
+            <button class="topbar__lang" type="button">TR</button>
+
+            <!-- Sadece simge olan düğmelerde aria-label şart: ekran okuyucu
+           "Ara" diye okur, yoksa kör bir kullanıcı ne olduğunu bilemez. -->
+            <button class="topbar__search" type="button" aria-label="Ara">🔍</button>
+        </div>
+     </nav>
+
+     <!--üst bölümü-->
+     <!--header: sayfanın giriş tanıtım bölümüdür-->
+     <header class="hero">
+        <h1 class="hero__title">KÖŞE SMASH</h1>
+        <p class="hero__tagline">Street Corner . Burger . Tenders . Taco . Coffee </p>
+     
+     <!--kayan yazı bandı-->
+     <div class="marque" aria-hidden="true">
+        <div class="marque__track"></div>
+     </div>
+     </header>
+
+
+     <!--ana içerik-->
+     <!-- main: sayfanın asıl içeriğidir her sayfada bir tane olur.-->
+
+     <!-- BÖLÜMLER : katagori kutucuklarının kodu aşağıdaki şekilde olacak-->
+     <section id="home" class="home">
+        <h2 class="home__title">BÖLÜMLER</h2>
+        <div id="categories" class="categories"></div>
+     </section>
+
+     <!-- bölüm sayfası bir kutucuğa dokunnca açılacak-->
+
+     <section id="category-page__page" class="category-page" hidden>
+
+      <button class="category-page__back" type="button"← Bölümler</button></button>
+      <h2 class="category-page__title" id="category-title"></h2>
+      <!--ürünler buraya gelecek-->
+      <div id="product-list" class="products"></div>
+     </section>
+
+    </main>
+
+    <!--footer: sayfanın alt kısmı-->
+    <footer class="footer">
+         <p class="footer__brand">KÖŞE SMASH</p>
+         <p>Erzurum · @kosesmash</p>
+         <p class="footer__note">Fiyatlarımıza KDV dahildir.</p>
+  </footer>
+
+
+  
+  <!-- JS dosyamızı en sona ekliyoruz çünkü tarayıcı sayfayı yukarıdan aşağıya doğru okur -->
+   <script src="js/app.js"></script>
+</body>
+</html>
+
+
+
